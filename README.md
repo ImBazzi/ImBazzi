@@ -52,6 +52,7 @@ AI 환경에서 사람의 행동과 상황 판단을 활용하는 CAPTCHA 서비
 
 ## Certifications
 
+- 정보처리기사
 - AWS Certified Solutions Architect – Associate
 - AWS Certified Cloud Practitioner
 - TOPCIT 수준 3
